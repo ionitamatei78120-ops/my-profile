@@ -1,0 +1,85 @@
+/* Style général */
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Container centré */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Cartes blanches */
+.card-white {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Titres */
+h1, h2 {
+  font-family: Helvetica, sans-serif;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+h2 {
+  color: #3498db;
+}
+
+/* Texte centré */
+.text-center {
+  text-align: center;
+}
+
+/* Image ronde */
+.img-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+/* Bouton */
+.btn-blue {
+  display: inline-block;
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #2980b9;
+}
+
+/* Liens */
+a {
+  text-decoration: none;
+  color: #3498db;
+}
+
+a:hover {
+  color: #1d6fa5;
+}
+
+/* Liste inline */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 15px;
+  font-size: 20px;
+}
